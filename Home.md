@@ -1,7 +1,5 @@
 ### Sobre o projeto
 
-Inclua uma visão geral das metas e do contexto do projeto.
-
 ## 1. Tema
 
 ### Sistema de Gestão para Mercearia (Açougue)
