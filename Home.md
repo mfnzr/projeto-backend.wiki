@@ -64,7 +64,7 @@ No dia a dia, isso significa menos tempo gasto com controles manuais, menos desp
 | Código | Descrição |
 | --- | --- |
 | RNF01 | O sistema deve ser desenvolvido seguindo a arquitetura REST, retornando dados em formato JSON. |
-| RNF02 | O sistema deve armazenar os dados em um banco de dados relacional (ex: PostgreSQL, MySQL). |
+| RNF02 | O sistema deve armazenar os dados em um banco de dados não relacional (MongoDB). |
 | RNF03 | O sistema deve garantir a integridade dos dados, evitando estoque negativo ou inconsistências em transações concorrentes. |
 | RNF04 | As senhas dos usuários devem ser armazenadas de forma criptografada (hash). |
 | RNF05 | O sistema deve implementar controle de acesso baseado em perfis (autorização), restringindo funcionalidades conforme o nível do usuário. |
