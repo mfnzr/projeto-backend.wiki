@@ -1,5 +1,3 @@
 # Para melhor visualização faça dowload do SVG anexado!
 
-<img width="9032" height="3671" alt="fluxos-carne-assada-1 - Abertura do dia drawio(1)" src="https://github.com/user-attachments/assets/87ec7c1c-0313-4121-a204-ebb65157d1b8" />
-
-
+<img width="8671" height="3091" alt="fluxos-carne-assada-eduardo-maria-0 - Visao geral drawio" src="https://github.com/user-attachments/assets/dadadfa3-cc91-4f25-8071-49178d4eb476" />
