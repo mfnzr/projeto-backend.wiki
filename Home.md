@@ -88,7 +88,3 @@ A escolha por PHP sem framework se justifica pelo caráter didático do projeto:
 Em contrapartida, a equipe adotará uma organização em camadas (rotas, controllers, services e acesso a dados) para manter o código organizado e evitar que a ausência de framework resulte em um script único e difícil de manter.
 
 Já a escolha do MongoDB como banco de dados se justifica pela flexibilidade de esquema, útil em um domínio onde produtos podem ter atributos distintos conforme a categoria (ex: um lote de carne tem data de validade e fornecedor, enquanto um produto industrializado pode ter marca e código de barras), sem exigir alterações estruturais em tabelas como ocorreria em um banco relacional.
-
-## 7. Diagrama das funcionalidades principais
-
-https://miro.com/app/board/uXjVHrVXzX8=/?share_link_id=787666748212
