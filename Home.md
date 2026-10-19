@@ -7,4 +7,5 @@ Saiba mais:
 1. [Descrição](https://github.com/mfnzr/projeto-backend/wiki/Descri%C3%A7%C3%A3o)
 2. [Diagrama de Atividades](https://github.com/mfnzr/projeto-backend/wiki/Diagrama-de-Atividades)
 3. [Modelagem do Banco de Dados](https://github.com/mfnzr/projeto-backend/wiki/Modelagem-do-Banco-de-Dados)
+4. [Autenticação e CRUD de produtos ADMIN](https://github.com/mfnzr/projeto-backend/wiki/Autenticação-e-CRUD-de-produtos-para-Admin)
 5. [Mantenedores](https://github.com/mfnzr/projeto-backend/wiki/Mantenedores)
