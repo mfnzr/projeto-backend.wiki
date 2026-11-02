@@ -1,6 +1,6 @@
 ## Vídeo Explicativo
 
-_Em breve._
+[CLIQUE AQUI](https://youtu.be/9ECA-38VcpM)
 
 ---
 
@@ -168,8 +168,9 @@ O populate cria, além dos usuários, produtos, acompanhamentos, clientes, produ
 
 **Exemplos de prompts utilizados:**
 
-- _A preencher pela equipe._
+- Você vai ser meu copiloto pra fazer o crud do sistema, não quero respostas prontas ou que você mexa em codigo so me aponte como funciona cada coisa e responda minhas duvidas
+- COmo  que funciona o regex do validates de customer
 
 **Análise crítica:**
 
-- _A preencher pela equipe._
+- O crud foi desenvolvido de maneira ágil, a IA ajudou muito como copilota no desenvolvimento, foi muito simples desenvolver com ela por conta da facilidade de tirar duvidas quando o claude code está vendo o código e entende o contexto, também é simples entender o framework pois a IA ensina o conceito e a prática, o código foi mantido de maneira simples e legivel, nós não gostamos muito de ternários então optamos pela simplicidade e legibilidade
