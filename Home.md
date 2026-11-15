@@ -10,4 +10,5 @@ Saiba mais:
 4. [Autenticação e CRUD de Produtos](https://github.com/mfnzr/projeto-backend/wiki/Autentica%C3%A7%C3%A3o-e-CRUD-de-produtos-para-Admin)
 5. [CRUD Completo do Sistema](https://github.com/mfnzr/projeto-backend/wiki/CRUD-completo-do-sistema)
 6. [Galeria de Imagens dos Produtos](https://github.com/mfnzr/projeto-backend/wiki/Galeria-de-imagens-dos-produtos)
-7. [Mantenedores](https://github.com/mfnzr/projeto-backend/wiki/Mantenedores)
+7. [Acompanhamentos dos Pedidos](https://github.com/mfnzr/projeto-backend/wiki/Acompanhamentos-dos-pedidos)
+8. [Mantenedores](https://github.com/mfnzr/projeto-backend/wiki/Mantenedores)
