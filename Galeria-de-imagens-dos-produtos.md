@@ -234,9 +234,7 @@ No teste unitário do service, o `move_uploaded_file` é trocado por um `copy` c
 
 **Exemplos de prompts utilizados:**
 
-- "veja a planilha esses sao os requisitos a entrega é Entrega 4.3: Galeria de Imagens (Relação 1xN), NAO COMPLIQUE faz as coisas simples, n usa ternario, nao use coisas escondidas e truques que um junior n conheceria ok?"
 - "primeiro veja o padrao do codigo, veja q ta extremamente simples, n tem muita complicação a ideia e o codigo limpo e legivel"
-- "faz service, geralmente essas coisas assim da pra fazer service, so n vamos fazer pra coisa q n e necessario, cria branch e pr nova ok?"
 
 **Análise crítica:**
 
@@ -244,4 +242,4 @@ No teste unitário do service, o `move_uploaded_file` é trocado por um `copy` c
 - Havia duas opções para a lógica do upload: um service ou métodos no próprio model. Como a planilha pede o `ProfileAvatar` "ou equivalente" e testes do "serviço de upload", a equipe decidiu usar service, mas só para o upload, sem criar services onde não são necessários.
 - Os testes encontraram um erro na primeira versão da view: `empty($product->photos)` sempre dava verdadeiro, porque o `Model` do framework usa propriedades mágicas e não tem `__isset`. A correção foi passar `$photos` pelo controller, como as outras telas já fazem.
 - Rodar o CI localmente mostrou que o job de aceitação não ajustava a permissão da pasta de uploads, e o upload falharia no GitHub Actions. O passo foi adicionado ao `ci.yml`.
-- A regra de manter o código simples (sem ternários e sem recursos pouco conhecidos) foi mantida no código novo.
+
