@@ -1,6 +1,6 @@
 ## Vídeo Explicativo
 
-_A preencher pela equipe._
+[CLIQUE AQUI_](https://youtu.be/HzFrIoG797E)
 
 ---
 
